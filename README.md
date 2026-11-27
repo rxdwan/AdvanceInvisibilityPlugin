@@ -31,7 +31,13 @@ A feature-rich Minecraft plugin for **Paper 1.21+** that grants players true, se
 
 > *Note: Instead of EssentialsX any economy plugin can be used.* 
 
-![Available for Paper](assets/badges/paper.png) ![Available for Purpur](assets/badges/purpur.png)
+![Available on Modrinth](assets/badges/modrinth.png) ![Available for Paper](assets/badges/paper.png) ![Available for Purpur](assets/badges/purpur.png)
+
+## Downloading
+
+Download the latest release from the [Releases](https://github.com/rxdwan/AdvanceInvisibilityPlugin/releases) section of this repository.
+
+**Modrinth**: https://modrinth.com/plugin/advanceinvisibility
 
 ## Installation
 
@@ -136,12 +142,6 @@ warnings:
 </table>
 
 > *Note: You can see your own armour and holding items but others players wont be able to. Similarly you can hear sounds you generate, others wont be able to hear them.*
-
-## Downloading
-
-Download the latest release from the [Releases](https://github.com/rxdwan/AdvanceInvisibilityPlugin/releases) section of this repository.
-
-**Modrinth**: *Under review...*
 
 ## Building from Source
 
