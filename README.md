@@ -33,7 +33,7 @@ A feature-rich Minecraft plugin for **Paper 1.21+** that grants players true, se
 
 ![Available on Modrinth](assets/badges/modrinth.png) ![Available for Paper](assets/badges/paper.png) ![Available for Purpur](assets/badges/purpur.png)
 
-## Downloading
+### Downloading
 
 Download the latest release from the [Releases](https://github.com/rxdwan/AdvanceInvisibilityPlugin/releases) section of this repository.
 
